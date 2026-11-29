@@ -1,0 +1,19 @@
+
+:root{--ink:#12382b;--papel:#f4f7ef;--ponto:#9be564;--grade:rgba(18,56,43,.06)}
+body{font-family:"Source Sans 3",sans-serif;background:var(--papel) radial-gradient(var(--grade) 1.5px,transparent 1.5px) 0 0/22px 22px;color:var(--ink);font-size:1.05rem}
+h1,h2,h3,h4,.navbar-brand{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;letter-spacing:-.01em}
+.bg-ink{background:var(--ink)!important}
+.nav-link.active{color:var(--ponto)!important;font-weight:600}
+.btn-ponto{background:var(--ponto);color:var(--ink);font-weight:700;border:0}.btn-ponto:hover{background:#b6f088;color:var(--ink)}
+.hero{background:var(--ink) url('../imagens/banner.svg') center/cover no-repeat;color:#fff}
+.hero .formula{font-family:"Bricolage Grotesque";font-size:1.1rem;color:var(--ponto);border-left:4px solid var(--ponto);padding-left:.8rem}
+.titulo{background:var(--ink) url('../imagens/banner.svg') center/cover no-repeat;color:#fff;border-bottom:6px solid var(--ponto)}
+.slide{padding:3.5rem 1rem 4.5rem;color:#fff}
+.s1{background:#2f7d4f url('../imagens/celula.svg') right 8% center/auto 85% no-repeat}.s2{background:#1f6f78 url('../imagens/dna.svg') right 8% center/auto 85% no-repeat}.s3{background:#6b4e9b url('../imagens/folha.svg') right 8% center/auto 85% no-repeat}
+.icone{font-size:2rem;color:#2f7d4f}
+code{color:var(--ink);background:#e3f6d3;padding:.2rem .5rem;border-radius:4px}
+.nota{background:#e3f6d3;border-left:6px solid var(--ponto)}
+.fb{font-weight:600}.fb.ok{color:#1a7f37}.fb.erro{color:#b42318}
+:focus-visible{outline:3px solid var(--ponto);outline-offset:2px}
+.foto{background:#fff;border-radius:12px;padding:.5rem;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+@media(max-width:768px){.s1,.s2,.s3{background-image:none}}
